@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172B4D">
+  <title>Agende Aqui Aureus</title>
+  <link rel="stylesheet" href="estilo-aureus.css">
+</head>
+<body>
+  <div class="tela-abertura" id="tela-abertura" role="status">
+    <img src="Logo Minimalista Aureus Agende Aqui.png" alt="Agende Aqui Aureus">
+    <p>Seu tempo merece uma experiência melhor.</p>
+    <div class="linha-carregamento"><span></span></div>
+  </div>
+
+  <header class="barra-superior">
+    <div class="conteiner navegacao-superior">
+      <button class="marca-aureus" data-visao="inicio" aria-label="Página inicial">
+        <img src="Logo Minimalista Aureus Agende Aqui.png" alt="Agende Aqui Aureus">
+      </button>
+      <nav class="menu-principal" id="menu-principal" aria-label="Navegação principal">
+        <button data-visao="inicio">Início</button>
+        <button data-visao="servicos">Serviços</button>
+        <button data-visao="como-funciona">Como funciona</button>
+      </nav>
+      <div class="acoes-navegacao">
+        <button class="botao-texto" id="botao-entrar">Entrar</button>
+        <button class="botao botao-primario" id="botao-agendar-cabecalho">Agendar serviço</button>
+        <button class="botao-icone" id="alternar-menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="aplicacao-aureus">
+    <div class="aviso-demonstrativo">
+      <strong>Site demonstrativo da Aureus Software</strong>
+    </div>
+    <section class="secao-inicio">
+      <div class="conteiner grade-inicio">
+        <div class="conteudo-inicio">
+          <div class="sobretitulo"><span></span> Desenvolvimento sob medida</div>
+          <h1>Soluções digitais feitas para <em>avançar seu negócio.</em></h1>
+          <p>Agende diretamente com a Aureus e transforme sua ideia em um projeto digital organizado, seguro e profissional.</p>
+          <div class="acoes-inicio">
+            <button class="botao botao-primario botao-grande" data-visao="servicos">Conheça nossos serviços</button>
+            <button class="botao botao-secundario botao-grande" id="agendar-servico-inicio">Agendar um serviço</button>
+          </div>
+          <div class="linha-confianca"><strong>✓</strong><span><strong>Atendimento exclusivo da Aureus</strong><small>Planejamento, desenvolvimento e suporte em um só lugar</small></span></div>
+        </div>
+        <div class="visual-inicio">
+          <div class="janela-aplicacao">
+            <div class="barra-janela"><span></span><span></span><span></span></div>
+            <div class="conteudo-janela">
+              <aside><strong>Aureus</strong><b>⌂</b><b>‹/›</b><b>▦</b></aside>
+              <div class="painel-janela">
+                <small>Projeto digital</small>
+                <strong>Visão geral</strong>
+                <div class="grade-indicadores">
+                  <div><small>Etapas concluídas</small><strong>8</strong></div>
+                  <div><small>Entregas</small><strong>Organizadas</strong></div>
+                </div>
+                <div class="linha-desenvolvimento"><b></b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-padrao" id="secao-servicos">
+      <div class="conteiner">
+        <div class="cabecalho-secao"><div><span class="chave">Serviços da Aureus</span><h2>O que podemos desenvolver</h2></div><button class="botao-link" data-visao="servicos">Ver todos →</button></div>
+        <div class="grade-servicos" id="grade-servicos-inicio"></div>
+      </div>
+    </section>
+
+    <section class="secao-padrao secao-acesso-demonstracao">
+      <div class="conteiner acesso-demonstracao">
+        <div>
+          <span class="chave">Teste gratuito</span>
+          <h2>Quer conhecer a Área Aureus?</h2>
+          <p>Use os dados abaixo para testar o painel administrativo da demonstração.</p>
+        </div>
+        <div class="cartoes-acesso">
+          <div class="cartao-acesso"><span>E-mail de teste</span><strong>demo@aureussoftware.example</strong></div>
+          <div class="cartao-acesso"><span>Senha de teste</span><strong>AureusDemo#2026</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-padrao secao-consulta"><div class="conteiner consulta-solicitacao"><div><span class="chave">Acompanhar solicitação</span><h2>Consulte o status do seu pedido</h2></div><form id="formulario-consulta" class="formulario-consulta"><label class="campo"><span>E-mail ou WhatsApp</span><input name="identificador" required placeholder="Digite o mesmo e-mail ou número usado na solicitação"></label><button class="botao botao-primario" type="submit">Consultar</button></form><div id="resultado-consulta" class="resultado-consulta"></div></div></section>
+
+    <section class="secao-padrao secao-como-funciona" id="secao-como-funciona">
+      <div class="conteiner">
+        <div class="cabecalho-central"><span class="chave">Um processo claro</span><h2>Do planejamento à entrega</h2></div>
+        <div class="grade-etapas">
+          <article><span>01</span><b>01</b><h3>Entenda sua necessidade</h3><p>Escolha o serviço e conte o objetivo do seu projeto.</p></article>
+          <article><span>02</span><b>02</b><h3>Marque uma conversa</h3><p>Selecione a data e o horário disponível da Aureus.</p></article>
+          <article><span>03</span><b>03</b><h3>Comece o desenvolvimento</h3><p>A equipe Aureus organiza requisitos, prazos e próximos passos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao-padrao secao-sobre">
+      <div class="conteiner grade-sobre">
+        <div><span class="chave">Sobre a Aureus</span><h2>Tecnologia com organização e proximidade.</h2></div>
+        <p>A Aureus desenvolve soluções digitais sob medida, com acompanhamento claro em cada etapa. Nosso agendamento online reúne planejamento, atendimento e histórico em uma única plataforma.</p>
+      </div>
+    </section>
+
+    <section class="secao-padrao secao-contato-profissional">
+      <div class="conteiner contato-profissional">
+        <div><span class="chave">Interessado em contratar?</span><h2>Fale diretamente com a Aureus Software</h2></div>
+        <div class="acoes-contato"><a class="botao botao-secundario" href="mailto:aureussoftware.dev@gmail.com">aureussoftware.dev@gmail.com</a><a class="botao botao-primario" href="https://wa.me/5531993073014" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+      </div>
+    </section>
+
+    <section class="secao-padrao secao-perguntas">
+      <div class="conteiner grade-perguntas">
+        <div><span class="chave">Perguntas frequentes</span><h2>Dúvidas comuns</h2></div>
+        <div class="lista-perguntas">
+          <details open><summary>Posso agendar uma reunião para requisitos?<b>+</b></summary><p>Sim. Escolha a consultoria ou levantamento de requisitos e selecione um horário disponível.</p></details>
+          <details><summary>Como acompanho meu projeto?<b>+</b></summary><p>O histórico de solicitações fica disponível na área de agendamentos deste navegador.</p></details>
+          <details><summary>Posso cancelar ou reagendar?<b>+</b></summary><p>Sim. A administração pode confirmar, cancelar ou reagendar reservas.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape"><div class="conteiner grade-rodape"><div><img class="logo-rodape" src="Logo Minimalista Aureus Agende Aqui.png" alt="Agende Aqui Aureus"><p>Agendamentos inteligentes. Experiências extraordinárias.</p></div><div><strong>Plataforma</strong><button data-visao="servicos">Serviços</button></div><div><strong>Contato profissional</strong><a href="mailto:aureussoftware.dev@gmail.com">aureussoftware.dev@gmail.com</a><a href="https://wa.me/5531993073014" target="_blank" rel="noopener">WhatsApp: (31) 99307-3014</a></div></div></footer>
+
+  <div class="fundo-modal" id="modal-agendamento" aria-hidden="true">
+    <div class="modal modal-agendamento" role="dialog" aria-modal="true" aria-labelledby="titulo-agendamento">
+      <button class="fechar-modal" data-fechar="modal-agendamento" aria-label="Fechar">×</button>
+      <div class="cabecalho-agendamento"><div><span class="chave">Agendamento Aureus</span><h2 id="titulo-agendamento">Escolha seu atendimento</h2></div><div class="progresso-agendamento"><span class="ativo">1</span><i></i><span>2</span><i></i><span>3</span></div></div>
+      <div class="corpo-agendamento">
+        <aside class="resumo-agendamento" id="resumo-agendamento"></aside>
+        <div class="etapas-agendamento">
+          <section class="etapa-agendamento ativa" data-etapa="1"><h3>Serviço</h3><div class="opcoes-servico" id="opcoes-servico"></div></section>
+          <section class="etapa-agendamento" data-etapa="2"><h3>Data e horário</h3><label class="campo-calendario"><span>Escolha uma data</span><input id="entrada-data" type="date" required></label><div class="grade-horarios" id="grade-horarios"></div></section>
+          <section class="etapa-agendamento" data-etapa="3"><h3>Dados de contato e projeto</h3><form class="formulario-confirmacao" id="formulario-confirmacao"><label class="campo"><span>Nome</span><input name="nome-cliente" required minlength="3" autocomplete="name"></label><label class="campo"><span>E-mail</span><input name="email-cliente" type="email" required autocomplete="email"></label><label class="campo"><span>WhatsApp</span><input name="telefone-cliente" type="tel" required minlength="10" autocomplete="tel"></label><label class="campo campo-mensagem"><span>O que você deseja desenvolver?</span><textarea name="mensagem-cliente" maxlength="500" rows="5" placeholder="Descreva brevemente sua ideia, objetivo e funcionalidades..."></textarea><small><span id="contador-mensagem">0</span>/500 caracteres</small></label><input name="empresa" class="campo-oculto" tabindex="-1" autocomplete="off"></form></section>
+        </div>
+      </div>
+      <div class="rodape-agendamento"><button class="botao botao-secundario" id="voltar-agendamento" disabled>Voltar</button><button class="botao botao-primario" id="avancar-agendamento">Continuar</button></div>
+    </div>
+  </div>
+
+  <div class="fundo-modal" id="modal-cancelamento" aria-hidden="true">
+    <div class="modal modal-cancelamento" role="dialog" aria-modal="true" aria-labelledby="titulo-cancelamento">
+      <button class="fechar-modal" data-fechar="modal-cancelamento" aria-label="Fechar">×</button>
+      <div class="conteudo-cancelamento"><span class="chave">Cancelamento da solicitação</span><h2 id="titulo-cancelamento">Informe o motivo</h2><label class="campo"><span>Motivo mostrado ao cliente</span><textarea id="motivo-cancelamento" maxlength="500" rows="5" required placeholder="Explique de forma clara o motivo do cancelamento"></textarea></label><button class="botao botao-primario" id="confirmar-cancelamento">Cancelar solicitação</button></div>
+    </div>
+  </div>
+
+  <div class="fundo-modal" id="modal-autenticacao" aria-hidden="true">
+    <div class="modal modal-autenticacao" role="dialog" aria-modal="true">
+      <button class="fechar-modal" data-fechar="modal-autenticacao" aria-label="Fechar">×</button>
+      <div class="lateral-autenticacao"><img src="Logo Minimalista Aureus Agende Aqui.png" alt="Agende Aqui Aureus"><h2>Seu projeto começa com uma conversa.</h2></div>
+      <div class="conteudo-autenticacao"><h2 id="titulo-autenticacao">Teste a Área Aureus</h2><p><strong>E-mail:</strong> demo@aureussoftware.example<br><strong>Senha:</strong> AureusDemo#2026</p><form id="formulario-autenticacao"><label class="campo"><span>E-mail profissional</span><input name="email" type="email" required></label><label class="campo"><span>Senha</span><input name="senha" type="password" required></label><button class="botao botao-primario botao-enviar" type="submit">Entrar</button></form><p class="aviso-integracao">Esta é uma área demonstrativa local. Para contratar a Aureus Software, acesse <a href="mailto:aureussoftware.dev@gmail.com">aureussoftware.dev@gmail.com</a> ou <a href="https://wa.me/5531993073014" target="_blank" rel="noopener">WhatsApp (31) 99307-3014</a>.</p></div>
+    </div>
+  </div>
+<!-- Desenvolvido por Antônio Sidrim da equipe Aureus Software -->
+  <div class="aviso-aureus" id="aviso-aureus" role="status"><span></span></div>
+  <script src="interface-aureus.js"></script>
+</body>
+</html>
